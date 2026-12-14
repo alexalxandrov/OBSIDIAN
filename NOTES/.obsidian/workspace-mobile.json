@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "3b5cab604747f3d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ca5d28c0c8f4fc9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "840d89c296ebe775",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Персона/Notes_261001_130459.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Notes_261001_130459"
+            }
+          },
+          {
+            "id": "343ff03ada6a6051",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Общие/Не потерять.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Не потерять"
+            }
+          },
+          {
+            "id": "e3057fa0756d382e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Общие/Без названия.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Без названия"
+            }
+          },
+          {
+            "id": "c96138c11175fcf5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Общие/Теория мёртвого интернета.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Теория мёртвого интернета"
+            }
+          },
+          {
+            "id": "5dabf80de1f4bb1d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "02e95fc675685d18",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "0fc668a3564ada74",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Файловый менеджер"
+        }
+      },
+      {
+        "id": "821044d258400005",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Поиск"
+        }
+      },
+      {
+        "id": "1ee7e023d1cdb88a",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Теги"
+        }
+      },
+      {
+        "id": "7b1a716695617f69",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Все свойства"
+        }
+      },
+      {
+        "id": "08f6a97126d9df4b",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Закладки"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "1e440f434dcf68fd",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "16aff6d9e0776e5c",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Общие/Не потерять.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Обратные ссылки"
+        }
+      },
+      {
+        "id": "2f2a7a28d2cd465a",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Исходящие ссылки"
+        }
+      },
+      {
+        "id": "08a29b8797b9768b",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Структура"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "5dabf80de1f4bb1d",
+  "lastOpenFiles": [
+    "Общие/Сурдология.md",
+    "Общие/Не потерять.md",
+    "Персона/Notes_261001_130459.md",
+    "Общие/Теория мёртвого интернета.md",
+    "Общие/Без названия.md",
+    "Без названия",
+    "Общие/Notes_260914_190421.md",
+    "Общие/Notes_261119_120420.md",
+    "Общие/Notes_261120_155209.md",
+    "Общие/Notes_260227_132658.md",
+    "Общие/Notes_260226_003613.md",
+    "2026-11-22.md",
+    "Без названия 1.base",
+    "Без названия.base",
+    "Производство/Notes_260919_024727.md",
+    "Calais/Notes_260922_015526.md",
+    "Производство/Производство/Notes_260919_024411.txt",
+    "Производство/Производство/Notes_260920_175458.txt",
+    "Производство/Производство/Notes_260920_003109.txt",
+    "Производство/Производство/Notes_260919_024727.txt",
+    "Производство/Производство",
+    "Общие",
+    "USA",
+    "Производство.md"
+  ]
+}
