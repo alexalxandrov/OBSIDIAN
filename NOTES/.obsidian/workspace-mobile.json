@@ -67,10 +67,13 @@
             "id": "5dabf80de1f4bb1d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "type": "bases",
+              "state": {
+                "file": "Дела/Дмитриева Sandringham/Реестр дела.base",
+                "viewName": "Все карточки"
+              },
+              "icon": "lucide-table",
+              "title": "Реестр дела"
             }
           }
         ],

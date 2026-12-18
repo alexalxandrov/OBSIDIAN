@@ -2,7 +2,6 @@ filters:
   and:
     - file.inFolder("Дела/Дмитриева Sandringham")
     - file.ext == "md"
-
 properties:
   file.name:
     displayName: Название
@@ -16,55 +15,50 @@ properties:
     displayName: Приоритет
   note.уровень_источника:
     displayName: Уровень источника
-
 views:
   - type: table
-    name: "Все карточки"
+    name: Все карточки
     order:
       - file.name
-      - note.тип
-      - note.статус
-      - note.дата
-      - note.приоритет
-      - note.уровень_источника
-
+      - тип
+      - статус
+      - дата
+      - приоритет
+      - уровень_источника
   - type: table
-    name: "Открытые вопросы"
+    name: Открытые вопросы
     filters:
       and:
         - note.тип == "открытый вопрос"
     order:
-      - note.приоритет
-      - note.статус
+      - приоритет
+      - статус
       - file.name
-
   - type: table
-    name: "Гипотезы и версии"
+    name: Гипотезы и версии
     filters:
       and:
         - note.тип == "гипотеза"
     order:
-      - note.статус
+      - статус
       - file.name
-
   - type: table
-    name: "Задачи"
+    name: Задачи
     filters:
       and:
         - note.тип == "задача проверки"
     order:
-      - note.приоритет
-      - note.статус
+      - приоритет
+      - статус
       - file.name
-
   - type: table
-    name: "Доска задач по статусу"
+    name: Доска задач по статусу
     filters:
       and:
         - note.тип == "задача проверки"
     groupBy:
-      property: note.статус
+      property: статус
       direction: ASC
     order:
-      - note.приоритет
+      - приоритет
       - file.name

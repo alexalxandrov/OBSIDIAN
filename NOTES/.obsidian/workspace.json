@@ -11,10 +11,13 @@
             "id": "d0beaad70644c2a3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "type": "bases",
+              "state": {
+                "file": "Дела/Дмитриева Sandringham/Реестр дела.base",
+                "viewName": "Все карточки"
+              },
+              "icon": "lucide-table",
+              "title": "Реестр дела"
             }
           }
         ]
@@ -181,7 +184,7 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "4c07468ee18ed2b5",
+  "active": "d0beaad70644c2a3",
   "lastOpenFiles": [
     "Дела/Эпштейн/Без названия.canvas",
     "Дела/Дмитриева Sandringham",

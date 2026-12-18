@@ -11,10 +11,13 @@
             "id": "7b2225ee880e6a28",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "type": "bases",
+              "state": {
+                "file": "NOTES/Дела/Дмитриева Sandringham/Реестр дела.base",
+                "viewName": "Все карточки"
+              },
+              "icon": "lucide-table",
+              "title": "Реестр дела"
             }
           }
         ]
@@ -183,6 +186,9 @@
   },
   "active": "7b2225ee880e6a28",
   "lastOpenFiles": [
+    "NOTES/Дела/Дмитриева Sandringham/Карта дела — структура и линии исследования.canvas",
+    "NOTES/Дела/Дмитриева Sandringham/00. Главная заметка.md",
+    "NOTES/Дела/Дмитриева Sandringham/Реестр дела.base",
     "NOTES/Дела/Дмитриева Sandringham/01. Факты/F-018 — Нет известного приговора за убийство Алисы.md",
     "NOTES/Дела/Дмитриева Sandringham/01. Факты/F-001 — Личность и возраст Алисы.md"
   ]
