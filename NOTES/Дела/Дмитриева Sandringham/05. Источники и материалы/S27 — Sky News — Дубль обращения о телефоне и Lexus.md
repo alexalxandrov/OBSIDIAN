@@ -11,15 +11,11 @@ tags:
 
 # S27 — Sky News — Дубль обращения о телефоне и Lexus
 
-**Библиографическая запись:** **[S27] Sky News / ITV archive, appeal for missing phone and car, 2012.** [https://news.sky.com/story/beach-search-in-murder-hunt-10481611 — Текст полицейского appeal о LG GM360 и Lexus.
+**Библиографическая запись:** S27 Sky News / ITV archive, appeal for missing phone and car, 2012. — Текст полицейского appeal о LG GM360 и Lexus.
 
 **Ссылка:** [Открыть источник](https://news.sky.com/story/beach-search-in-murder-hunt-10481611)
 
-**Издание:** Sky News.
-
-**Дата:** 2012.
-
-**Оценка уровня:** B — дубль S04.
+**Оценка:** B — дубль S04.
 
 **Ограничение:** Дублирует S04; не считать независимым подтверждением.
 

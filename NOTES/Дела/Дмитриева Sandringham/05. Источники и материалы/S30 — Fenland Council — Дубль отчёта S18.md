@@ -11,17 +11,13 @@ tags:
 
 # S30 — Fenland Council — Дубль отчёта S18
 
-**Библиографическая запись:** **[S30] Fenland District Council, Operation Pheasant / Endeavour report (same as S18, supporting official local context).** [https://www.fenland.gov.uk/localgov/Data/Cabinet/201601211600/Agenda/att5933.pdf — Официальные местные материалы о межведомственном ответе на трудовую эксплуатацию.
+**Библиографическая запись:** S30 Fenland District Council, Operation Pheasant / Endeavour report (same as S18, supporting official local context). — Официальные местные материалы о межведомственном ответе на трудовую эксплуатацию.
 
 **Ссылка:** [Открыть источник](https://www.fenland.gov.uk/localgov/Data/Cabinet/201601211600/Agenda/att5933.pdf)
 
-**Издание:** Fenland District Council.
+**Оценка:** A — дубль S18.
 
-**Дата:** 2016-01-21.
-
-**Оценка уровня:** A — дубль S18.
-
-**Ограничение:** Повторная ссылка на тот же отчёт, что и S18.
+**Ограничение:** Повторно ссылается на тот же отчёт, что и S18; не считать независимым подтверждением.
 
 ---
 **Навигация:** [[00. Главная заметка]] · [[Навигация — Источники и материалы]].
