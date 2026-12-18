@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e2074bb78f54f0f9",
+        "id": "a0de412602e3ab09",
         "type": "tabs",
         "children": [
           {
-            "id": "f1a1402ee5ff665a",
+            "id": "7b2225ee880e6a28",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -181,6 +181,9 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "f1a1402ee5ff665a",
-  "lastOpenFiles": []
+  "active": "7b2225ee880e6a28",
+  "lastOpenFiles": [
+    "NOTES/Дела/Дмитриева Sandringham/01. Факты/F-018 — Нет известного приговора за убийство Алисы.md",
+    "NOTES/Дела/Дмитриева Sandringham/01. Факты/F-001 — Личность и возраст Алисы.md"
+  ]
 }
