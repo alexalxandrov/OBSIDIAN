@@ -1,0 +1,70 @@
+filters:
+  and:
+    - file.inFolder("Дела/Габриэла Рико Хименес")
+    - file.ext == "md"
+
+properties:
+  file.name:
+    displayName: Название
+  note.тип:
+    displayName: Тип
+  note.статус:
+    displayName: Статус
+  note.дата:
+    displayName: Дата
+  note.приоритет:
+    displayName: Приоритет
+  note.уровень_источника:
+    displayName: Уровень источника
+
+views:
+  - type: table
+    name: "Все карточки"
+    order:
+      - file.name
+      - note.тип
+      - note.статус
+      - note.дата
+      - note.приоритет
+      - note.уровень_источника
+
+  - type: table
+    name: "Открытые вопросы"
+    filters:
+      and:
+        - note.тип == "открытый вопрос"
+    order:
+      - note.приоритет
+      - note.статус
+      - file.name
+
+  - type: table
+    name: "Гипотезы и версии"
+    filters:
+      and:
+        - note.тип == "гипотеза"
+    order:
+      - note.статус
+      - file.name
+
+  - type: table
+    name: "Задачи"
+    filters:
+      and:
+        - note.тип == "задача проверки"
+    order:
+      - note.приоритет
+      - note.статус
+      - file.name
+
+  - type: table
+    name: "Доска задач по статусу"
+    filters:
+      and:
+        - note.тип == "задача проверки"
+    groupBy:
+      property: note.статус
+      direction: ASC
+    order:
+      - note.приоритет
+      - file.name
