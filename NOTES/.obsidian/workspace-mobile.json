@@ -67,13 +67,14 @@
             "id": "5dabf80de1f4bb1d",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Дела/Дмитриева Sandringham/Реестр дела.base",
-                "viewName": "Все карточки"
+                "file": "00. Навигация.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Реестр дела"
+              "icon": "lucide-file",
+              "title": "00. Навигация"
             }
           }
         ],
@@ -229,6 +230,7 @@
   },
   "active": "5dabf80de1f4bb1d",
   "lastOpenFiles": [
+    "Дела/Дмитриева Sandringham/Реестр дела.base",
     "Общие/Сурдология.md",
     "Общие/Не потерять.md",
     "Персона/Notes_261001_130459.md",
