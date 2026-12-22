@@ -6,6 +6,7 @@ id: "EPS-P-007"
 источники:
   - "[[EPS-SRC-007 — Guardian Police Scotland inquiry Balmoral October 2026]]"
   - "[[EPS-SRC-008 — Telegraph via Gulf News RAF Marham Sandringham 2000]]"
+  - "[[EPS-SRC-009 — Sky News Police Scotland Balmoral inquiry 19 November 2026]]"
 tags:
   - дело/эпштейн
   - тип/лицо
@@ -20,6 +21,10 @@ tags:
 Два вторичных источника описывают Andrew как принимающую сторону в двух отдельных исторических эпизодах:
 - **Balmoral, 1999:** Guardian сообщает, что Epstein и Ghislaine Maxwell находились в Balmoral как гости Andrew; в статье передано заявление Police Scotland от 30 октября 2026 года о том, что полиция получила информацию и проводит inquiries на очень ранней стадии.
 - **Sandringham, декабрь 2000:** Telegraph, перепечатанный Gulf News, сообщает, что после прибытия самолёта Epstein/Maxwell в RAF Marham они были гостями Andrew в Sandringham. Andrew отдельно в интервью BBC называл событие shooting weekend.
+
+## Balmoral inquiry, update 19 November 2026
+
+Chief Constable Jo Farrell told Sky News that Police Scotland is examining information received from parties, including allegations of trafficking of women at Balmoral involving Epstein and Andrew. This is the scope of information under examination, not a finding of criminal conduct. The source does not establish any link to Alisa Dmitrijeva.
 
 ## Ограничения
 
