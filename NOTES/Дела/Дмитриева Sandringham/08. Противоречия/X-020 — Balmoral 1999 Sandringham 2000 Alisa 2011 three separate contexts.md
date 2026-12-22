@@ -23,6 +23,8 @@ tags:
 
 ## 1. Balmoral, 1999
 
+**Уточнение от 19.11.2026:** Chief Constable Police Scotland Jo Farrell сказала Sky News, что полиция изучает полученную информацию, включая allegations о trafficking of women at Balmoral involving Epstein and Andrew. Это подтверждает предмет проверки, не факт преступления. См. [[S40]] и [[T-028]].
+
 The Guardian 30.10.2026 сообщает о пребывании Epstein и Maxwell в Balmoral в 1999 году как гостей Andrew, о DOJ-released images и о ранней стадии Police Scotland inquiry по информации о пребывании Andrew, Epstein и Maxwell. Точный день визита и фактические обстоятельства возможных нарушений не раскрыты; полиция не сообщила деталей и не подтвердила конкретные обвинения.
 
 ## 2. Sandringham / RAF Marham, декабрь 2000
