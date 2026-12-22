@@ -17,7 +17,7 @@ tags:
 
 ## Source chain
 
-1. **Trial testimony:** David Rodgers testified on 8 December 2021 in *United States v. Ghislaine Maxwell*, Day 8. He said that he kept a personal pilot logbook with dates, destinations, flight time and passenger names. He reviewed the exhibit before testifying; said entries were made at or near the flight, probably within 30 minutes of the passengers leaving; and confirmed the logbook was a regular business record. The Court admitted Exhibit 662 under seal and a redacted public version 662-R.
+1. **Trial testimony:** David Rodgers testified on 8 December 2021 in *United States v. Ghislaine Maxwell*, Day 8. He said that he kept a personal pilot logbook with dates, destinations, flight time and passenger names. He reviewed the exhibit before testifying; said entries were made at or near the flight, probably within 30 minutes of the passengers leaving; and confirmed the logbook was a regular business record. The original GX 662 remained sealed. During Day 12, the parties presented a narrower redacted version as 662-RR; the transcript of *United States v. Maxwell*, Document 763, pages 110–112, records the court's admission of 662-RR. The CourtDaemon evidence index identifies 662-RR as the less-redacted public version replacing the earlier 662-R.
    - Transcript text: https://maxwell.courtdaemon.com/trial/day/8/david-rodgers/
    - Searchable transcript excerpt: lines 735–870 (passenger manifests, logbook, authentication and admission); lines 1145–1164 (how unknown passengers were recorded).
    - Archive evidence description: https://maxwell.courtdaemon.com/evidence/trial/flight-logbook-of-epstein-pilot-david-rodgers/
