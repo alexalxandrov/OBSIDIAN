@@ -1,29 +1,219 @@
 {
-	"nodes":[
-		{"id":"case0001","type":"file","file":"Дела/Дмитриева Sandringham/00. Главная заметка.md","x":0,"y":0,"width":400,"height":250},
-		{"id":"section00","type":"file","file":"Дела/Дмитриева Sandringham/01. Факты/Навигация — Факты.md","x":-1500,"y":430,"width":360,"height":240},
-		{"id":"section01","type":"file","file":"Дела/Дмитриева Sandringham/02. Утверждения/Навигация — Утверждения.md","x":-700,"y":430,"width":360,"height":240},
-		{"id":"section02","type":"file","file":"Дела/Дмитриева Sandringham/03. Вопросы/Навигация — Вопросы.md","x":100,"y":430,"width":360,"height":240},
-		{"id":"section03","type":"file","file":"Дела/Дмитриева Sandringham/04. Гипотезы и версии/Навигация — Гипотезы и версии.md","x":900,"y":430,"width":360,"height":240},
-		{"id":"section04","type":"file","file":"Дела/Дмитриева Sandringham/05. Источники и материалы/Навигация — Источники и материалы.md","x":-1500,"y":960,"width":360,"height":240},
-		{"id":"section05","type":"file","file":"Дела/Дмитриева Sandringham/06. Хронология/Навигация — Хронология.md","x":-700,"y":960,"width":360,"height":240},
-		{"id":"section06","type":"file","file":"Дела/Дмитриева Sandringham/07. Участники и объекты/Навигация — Участники и объекты.md","x":100,"y":960,"width":360,"height":240},
-		{"id":"section07","type":"file","file":"Дела/Дмитриева Sandringham/08. Противоречия/Навигация — Противоречия.md","x":900,"y":960,"width":360,"height":240},
-		{"id":"section08","type":"file","file":"Дела/Дмитриева Sandringham/09. Аналитические записки/Навигация — Аналитические записки.md","x":-1500,"y":1490,"width":360,"height":240},
-		{"id":"section09","type":"file","file":"Дела/Дмитриева Sandringham/10. Выводы/Навигация — Выводы.md","x":-700,"y":1490,"width":360,"height":240},
-		{"id":"section10","type":"file","file":"Дела/Дмитриева Sandringham/11. Задачи и проверки/Навигация — Задачи и проверки.md","x":100,"y":1490,"width":360,"height":240}
+	"nodes": [
+		{
+			"id": "case0001",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/00. Главная заметка.md",
+			"x": 0,
+			"y": 0,
+			"width": 400,
+			"height": 250
+		},
+		{
+			"id": "section00",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/01. Факты/Навигация — Факты.md",
+			"x": -1500,
+			"y": 430,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section01",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/02. Утверждения/Навигация — Утверждения.md",
+			"x": -700,
+			"y": 430,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section02",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/03. Вопросы/Навигация — Вопросы.md",
+			"x": 100,
+			"y": 430,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section03",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/04. Гипотезы и версии/Навигация — Гипотезы и версии.md",
+			"x": 900,
+			"y": 430,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section04",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/05. Источники и материалы/Навигация — Источники и материалы.md",
+			"x": -1500,
+			"y": 960,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section05",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/06. Хронология/Навигация — Хронология.md",
+			"x": -700,
+			"y": 960,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section06",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/07. Участники и объекты/Навигация — Участники и объекты.md",
+			"x": 100,
+			"y": 960,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section07",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/08. Противоречия/Навигация — Противоречия.md",
+			"x": 900,
+			"y": 960,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section08",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/09. Аналитические записки/Навигация — Аналитические записки.md",
+			"x": -1500,
+			"y": 1490,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section09",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/10. Выводы/Навигация — Выводы.md",
+			"x": -700,
+			"y": 1490,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section10",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/11. Задачи и проверки/Навигация — Задачи и проверки.md",
+			"x": 100,
+			"y": 1490,
+			"width": 360,
+			"height": 240
+		},
+		{
+			"id": "section11",
+			"type": "file",
+			"file": "Дела/Дмитриева Sandringham/12. Лица/Навигация — Лица.md",
+			"x": 900,
+			"y": 1490,
+			"width": 420,
+			"height": 260
+		}
 	],
-	"edges":[
-		{"id":"link00","fromNode":"case0001","fromSide":"bottom","toNode":"section00","toSide":"top","label":"раздел"},
-		{"id":"link01","fromNode":"case0001","fromSide":"bottom","toNode":"section01","toSide":"top","label":"раздел"},
-		{"id":"link02","fromNode":"case0001","fromSide":"bottom","toNode":"section02","toSide":"top","label":"раздел"},
-		{"id":"link03","fromNode":"case0001","fromSide":"bottom","toNode":"section03","toSide":"top","label":"раздел"},
-		{"id":"link04","fromNode":"case0001","fromSide":"bottom","toNode":"section04","toSide":"top","label":"раздел"},
-		{"id":"link05","fromNode":"case0001","fromSide":"bottom","toNode":"section05","toSide":"top","label":"раздел"},
-		{"id":"link06","fromNode":"case0001","fromSide":"bottom","toNode":"section06","toSide":"top","label":"раздел"},
-		{"id":"link07","fromNode":"case0001","fromSide":"bottom","toNode":"section07","toSide":"top","label":"раздел"},
-		{"id":"link08","fromNode":"case0001","fromSide":"bottom","toNode":"section08","toSide":"top","label":"раздел"},
-		{"id":"link09","fromNode":"case0001","fromSide":"bottom","toNode":"section09","toSide":"top","label":"раздел"},
-		{"id":"link10","fromNode":"case0001","fromSide":"bottom","toNode":"section10","toSide":"top","label":"раздел"}
+	"edges": [
+		{
+			"id": "link00",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section00",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link01",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section01",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link02",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section02",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link03",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section03",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link04",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section04",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link05",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section05",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link06",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section06",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link07",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section07",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link08",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section08",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link09",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section09",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link10",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section10",
+			"toSide": "top",
+			"label": "раздел"
+		},
+		{
+			"id": "link11",
+			"fromNode": "case0001",
+			"fromSide": "bottom",
+			"toNode": "section11",
+			"toSide": "top",
+			"label": "лица"
+		}
 	]
 }
