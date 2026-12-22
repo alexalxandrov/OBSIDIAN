@@ -8,6 +8,7 @@ id: "EPS-P-001"
   - "[[EPS-SRC-007 — Guardian Police Scotland inquiry Balmoral October 2026]]"
   - "[[EPS-SRC-008 — Telegraph via Gulf News RAF Marham Sandringham 2000]]"
   - "[[EPS-SRC-009 — Sky News Police Scotland Balmoral inquiry 19 November 2026]]"
+  - "[[EPS-SRC-013 — EFTA00020517–19: DOJ PDF и сторонняя OCR-транскрипция FBI intake record]]"
 tags:
   - дело/эпштейн
   - тип/лицо
@@ -29,6 +30,10 @@ tags:
 ## Balmoral inquiry, update 19 November 2026
 
 Police Scotland Chief Constable Jo Farrell told Sky News that the force is examining information received from parties, including allegations about trafficking of women at Balmoral involving Epstein and Andrew. This is the reported scope of information under examination, not a finding that the allegations are true. No link to Alisa Dmitrijeva is established.
+
+## Упоминание в анонимном FBI intake report EFTA00020517–19
+
+Сторонняя OCR-транскрипция intake report от 27.10.2020 передаёт рассказ анонимного заявителя, который утверждал, что женщина якобы говорила ему о сексуальном насилии со стороны Epstein и Donald J. Trump. Это лишь содержание анонимного обращения, не вывод FBI и не подтверждение обвинения. Oklahoma в complaint прямо отказалась утверждать истинность рассказа; DOJ публично охарактеризовало claims как “unfounded and false”. Оригинальный PDF не был визуально проверен в этой исследовательской сессии. См. [[EPS-SRC-013]] и [[EPS-F-003]].
 
 ## Ограничения
 
