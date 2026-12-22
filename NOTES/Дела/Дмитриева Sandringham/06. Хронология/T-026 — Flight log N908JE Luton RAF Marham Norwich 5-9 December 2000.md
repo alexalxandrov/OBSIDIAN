@@ -2,7 +2,7 @@
 id: "DMI-T-026"
 дело: "Дмитриева Sandringham"
 тип: "событие"
-статус: "flight-log extract and pilot testimony; passenger identity limits recorded"
+статус: "third-party searchable flight-log transcription; court-admitted 662-RR exists but exact page match is pending"
 дата: "2000-12-05 — 2000-12-09"
 источники:
   - "[[S36 — Court flight log 662-RR — RAF Marham 7 December 2000]]"
@@ -16,7 +16,7 @@ tags:
 
 # T-026 — Flight log N908JE: Luton — RAF Marham — Norwich, 5–9 December 2000
 
-**Aircraft:** Gulfstream G-1159B, registration N908JE.
+**Aircraft:** Gulfstream G-1159B, registration N908JE. Таблица ниже — производная поисковая транскрипция, не визуально сверенный лист Exhibit 662-RR. Судебный протокол подтверждает принятие редактированного журнала, но требуется сверить именно эту страницу и её строки.
 
 | Date | Flight | Route | Extracted passenger entries |
 |---|---:|---|---|
