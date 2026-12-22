@@ -7,6 +7,7 @@ id: "EPS-P-001"
   - "[[EPS-SRC-005 — Flight log N908JE RAF Marham 7 December 2000]]"
   - "[[EPS-SRC-007 — Guardian Police Scotland inquiry Balmoral October 2026]]"
   - "[[EPS-SRC-008 — Telegraph via Gulf News RAF Marham Sandringham 2000]]"
+  - "[[EPS-SRC-009 — Sky News Police Scotland Balmoral inquiry 19 November 2026]]"
 tags:
   - дело/эпштейн
   - тип/лицо
@@ -24,6 +25,10 @@ tags:
 ## Дополнительный royal-estate context
 
 Отдельный источник сообщает, что Epstein находился в Balmoral в 1999 году как гость Andrew вместе с Maxwell; публикация описывает DOJ-released imagery и раннюю стадию Police Scotland inquiry от 30 октября 2026 года. Другой источник сообщает, что после прилёта в RAF Marham 7 декабря 2000 года Epstein и Maxwell были гостями Andrew в Sandringham. Это разные события и разные Estate.
+
+## Balmoral inquiry, update 19 November 2026
+
+Police Scotland Chief Constable Jo Farrell told Sky News that the force is examining information received from parties, including allegations about trafficking of women at Balmoral involving Epstein and Andrew. This is the reported scope of information under examination, not a finding that the allegations are true. No link to Alisa Dmitrijeva is established.
 
 ## Ограничения
 
