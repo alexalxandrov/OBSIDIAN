@@ -11,6 +11,7 @@ id: "DMI-PERSON-P-019"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
   - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
   - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
+  - "[[S40 — Sky News — Police Scotland examines Balmoral trafficking allegations 19 November 2026]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -26,7 +27,7 @@ Ghislaine Maxwell — лицо, названное в источниках ка�
 
 ## Роль в контексте дела
 
-Отдельная публикация сообщает, что Maxwell и Epstein находились в Balmoral в 1999 году как гости Andrew; в 2026 году Guardian описала раннюю стадию Police Scotland inquiries, связанные с информацией об их пребывании там. Это отдельная линия, не доказательство связи с Алисой Дмитриевой.
+Отдельные публикации сообщают, что Maxwell и Epstein находились в Balmoral в 1999 году как гости Andrew. 19 ноября 2026 года Police Scotland подтвердила, что изучает информацию, включающую allegations о trafficking of women at Balmoral involving Epstein and Andrew. Это подтверждает предмет проверки, а не сам факт преступления; связь с Алисой Дмитриевой не установлена.
 
 Центральная персона мероприятия в Sandringham в декабре 2000 года, которое ICO описывает как surprise birthday party, устроенную Andrew для Maxwell. В интервью Andrew возражал против формулировки «birthday party» и называл событие «shooting weekend».
 
