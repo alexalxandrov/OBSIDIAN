@@ -15,6 +15,7 @@ id: "DMI-A-012"
   - "[[S37 — The Independent — Norfolk завершила оценку материалов Epstein 4 November 2026]]"
   - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
   - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
+  - "[[S40 — Sky News — Police Scotland examines Balmoral trafficking allegations 19 November 2026]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -68,7 +69,7 @@ Guardian 30 октября 2026 года сообщает, что Epstein и Max
 | David Rodgers | [[P-023 — David Rodgers]] | Пилот и держатель logbook, который он аутентифицировал в суде; не следует автоматически считать, что он был членом экипажа именно рейса 1429 без проверки оригинального листа |
 | Неназванная пассажирка | [[WIT-2000-001 — Female (1), пассажирка рейса N908JE]] | В flight-log extract указана только как Female (1); личность, возраст, статус и роль неизвестны |
 
-**Flight log:** 7 декабря 2000 года N908JE (G-1159B) летел из London Luton в RAF Marham. Следующий сегмент Marham–Norwich отмечен как Reposition. Отдельная запись 9 декабря показывает пассажиров на рейсе Norwich–Gander. См. [[F-025]] и [[T-026]].
+**Flight-log extraction:** 7 декабря 2000 года N908JE (G-1159B) летел из London Luton в RAF Marham. Следующий сегмент Marham–Norwich отмечен как Reposition. Отдельная запись 9 декабря показывает пассажиров на рейсе Norwich–Gander. См. [[F-025]] и [[T-026]].
 
 ## Уровень 4 — линия эксплуатации и угроз «как Алиса»
 
