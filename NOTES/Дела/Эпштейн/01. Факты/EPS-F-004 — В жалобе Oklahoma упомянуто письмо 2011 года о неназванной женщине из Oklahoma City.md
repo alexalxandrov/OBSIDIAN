@@ -21,4 +21,4 @@ tags:
 **Запрещённое умозаключение:** совпадение года с исчезновением Алисы Дмитриевой не связывает этот email с Алисой. В жалобе речь идёт о неназванной 22-летней женщине из Oklahoma City; Алисе в 2011 году было 17 лет, и её дело относится к Norfolk, UK. Никакой идентификации или контакта с Алисой не установлено.
 
 ---
-**Связанные записи:** [[EPS-SRC-011 — Oklahoma v Blanche complaint and AG release 18 December 2026]] · [[EPS-A-001 — Oklahoma / Kiefer 2000 и Alisa Dmitrijeva: разные линии]].
+**Связанные записи:** [[EPS-SRC-011 — Oklahoma v Blanche complaint and AG release 18 December 2026]] · [[EPS-A-001 — Oklahoma Kiefer 2000 и Alisa Dmitrijeva — связи не установлено]].

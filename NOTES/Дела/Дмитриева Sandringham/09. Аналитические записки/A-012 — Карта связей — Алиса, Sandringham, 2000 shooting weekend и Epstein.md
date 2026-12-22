@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "A-012"
+  - "A-012 — Карта связей: Алиса, Sandringham, 2000 shooting weekend и Epstein"
 id: "DMI-A-012"
 дело: "Дмитриева Sandringham"
 тип: "аналитическая записка"
