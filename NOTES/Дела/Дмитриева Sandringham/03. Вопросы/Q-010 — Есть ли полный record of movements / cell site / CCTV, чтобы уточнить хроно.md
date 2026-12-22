@@ -10,6 +10,8 @@ id: "DMI-Q-010"
   - "[[S05 — ITV — Коронерское разбирательство]]"
   - "[[S48 — Lynn News — Further tests to find how Alisa 17 died 13 January 2012]]"
   - "[[S49 — 15min.lt — Alisa Dmitrijeva inquest and CCTV claims 16 September 2014]]"
+  - "[[S51 — BBC Look East — Snettisham search broadcast transcript 26 January 2012]]"
+  - "[[S52 — Evening Standard — Missing girl dead since September 12 April 2012]]"
 tags:
   - дело/дмитриева
   - тип/вопрос
@@ -22,6 +24,7 @@ tags:
 Публичные материалы дают отдельные фрагменты:
 - последнее положительное наблюдение по обращению полиции 2013 года: Friar's Street, 00:15 31.08.2011, зелёный Lexus с двумя мужчинами;
 - Lynn News в январе 2012 года, по архивной цитате, упоминала дополнительное наблюдение Алисы в King's Lynn примерно через 45 минут;
+- BBC Look East 26.01.2012 сообщало, что полиция считала, что Алиса посетила Snettisham beach car park вечером 30 августа и вернулась туда в ранние часы 31 августа;
 - полиция просила откликнуться участников вечеринки на Snettisham beach 30–31 августа;
 - ITV сообщает, что телефонные данные помещали Алису на парковку Snettisham с двумя мужчинами, а последний сигнал был описан как «near Sandringham»;
 - публикации говорят о проверке CCTV на Asda и о продолжающемся просмотре CCTV в 2012 году;
