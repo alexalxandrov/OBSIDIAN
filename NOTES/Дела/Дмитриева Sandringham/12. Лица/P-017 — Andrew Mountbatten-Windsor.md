@@ -10,6 +10,7 @@ id: "DMI-PERSON-P-017"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
   - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
   - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
+  - "[[S40 — Sky News — Police Scotland examines Balmoral trafficking allegations 19 November 2026]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -36,7 +37,7 @@ tags:
 
 ## Balmoral 1999 — отдельный контекст
 
-Guardian 30 октября 2026 года сообщила о пребывании Epstein и Maxwell в Balmoral в 1999 году как гостей Andrew и о ранней стадии Police Scotland inquiries по информации об этом эпизоде. Это отдельный объект и отдельная полицейская линия. В материалах нет связи этого эпизода с Алисой Дмитриевой.
+Guardian 30 октября 2026 года сообщила о пребывании Epstein и Maxwell в Balmoral в 1999 году как гостей Andrew. 19 ноября 2026 года Chief Constable Police Scotland Jo Farrell подтвердила Sky News, что полиция изучает информацию, включающую allegations о trafficking of women на Balmoral involving Epstein and Andrew. Это подтверждает предмет проверки, но не доказывает сам факт преступления. Это отдельная шотландская линия; в материалах нет связи этого эпизода с Алисой Дмитриевой.
 
 ## Дополнительная проверка flight log 7 декабря 2000 года
 
