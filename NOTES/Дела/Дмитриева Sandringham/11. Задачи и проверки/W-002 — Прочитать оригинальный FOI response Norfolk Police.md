@@ -14,7 +14,7 @@ tags:
 
 # W-002 — Прочитать оригинальный FOI response Norfolk Police
 
-<badge>ВЫПОЛНЕНО</badge>
+🟢 **ВЫПОЛНЕНО**
 
 ## Результат
 
