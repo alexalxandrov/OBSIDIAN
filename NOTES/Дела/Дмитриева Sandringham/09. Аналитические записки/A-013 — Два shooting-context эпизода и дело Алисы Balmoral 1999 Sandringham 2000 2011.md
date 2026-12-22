@@ -11,6 +11,7 @@ id: "DMI-A-013"
   - "[[S36 — Court flight log 662-RR — RAF Marham 7 December 2000]]"
   - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
   - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
+  - "[[S40 — Sky News — Police Scotland examines Balmoral trafficking allegations 19 November 2026]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -33,7 +34,9 @@ tags:
 - Одна фотография, выпущенная DOJ, показывает Epstein и Maxwell в поле возле Balmoral; другие изображения, по описанию статьи, appear to show Andrew и Epstein на shooting trip.
 - Police Scotland получила информацию и начала evidence-led inquiries на очень ранней стадии в отношении времени пребывания Andrew с Epstein в Balmoral. Полиция не раскрывает деталей.
 
-**Что не установлено:** точные даты, полный список гостей, содержание каких-либо alleged offences, связь с Алисой.
+**Последующее обновление (19.11.2026):** Chief Constable Jo Farrell подтвердила Sky News, что Police Scotland изучает информацию от сторон, включая allegations о trafficking of women at Balmoral involving Epstein and Andrew. Это уточняет предмет проверки, но не доказывает, что преступление имело место.
+
+**Что не установлено:** точные даты, полный список гостей, личности предполагаемых потерпевших, конкретные действия и связь с Алисой.
 
 ## Контур B — Sandringham / RAF Marham, декабрь 2000
 
