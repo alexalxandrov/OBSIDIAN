@@ -5,6 +5,8 @@ id: "EPS-P-001"
 статус: "упоминание и passenger entry в сторонней flight-log transcription; original EFTA archive not fully reviewed"
 источники:
   - "[[EPS-SRC-005 — Flight log N908JE RAF Marham 7 December 2000]]"
+  - "[[EPS-SRC-007 — Guardian Police Scotland inquiry Balmoral October 2026]]"
+  - "[[EPS-SRC-008 — Telegraph via Gulf News RAF Marham Sandringham 2000]]"
 tags:
   - дело/эпштейн
   - тип/лицо
@@ -18,6 +20,10 @@ tags:
 В поисковой транскрипции полётного журнала David Rodgers на рейсе Gulfstream N908JE №1429 London Luton → RAF Marham от 7 декабря 2000 года указано имя Jeffrey Epstein. Транскрипция также перечисляет его на рейсах 5–6 декабря и 9 декабря 2000 года.
 
 Пилот David Rodgers в федеральном процессе подтвердил, что вёл logbook, описывал его состав и способ внесения пассажирских сведений; суд допустил редакции exhibit 662/662-R.
+
+## Дополнительный royal-estate context
+
+Отдельный источник сообщает, что Epstein находился в Balmoral в 1999 году как гость Andrew вместе с Maxwell; публикация описывает DOJ-released imagery и раннюю стадию Police Scotland inquiry от 30 октября 2026 года. Другой источник сообщает, что после прилёта в RAF Marham 7 декабря 2000 года Epstein и Maxwell были гостями Andrew в Sandringham. Это разные события и разные Estate.
 
 ## Ограничения
 
