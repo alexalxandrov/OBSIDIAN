@@ -15,9 +15,10 @@ tags:
 
 ## Основание
 
-Pilot David Rodgers testified on 8 December 2021 in *United States v. Ghislaine Maxwell*, Day 8, that he kept a personal logbook of flights he crewed, with destinations, flight times and passenger names. He identified the exhibit as a copy of his logbook; confirmed reviewing it for accuracy; testified that entries were made at or near the flight, probably within 30 minutes after passengers left; and the court admitted sealed Exhibit 662 and a redacted public version 662-R.
+Pilot David Rodgers testified on 8 December 2021 in *United States v. Ghislaine Maxwell*, Day 8, that he kept a personal logbook of flights he crewed, with destinations, flight times and passenger names. He identified the exhibit as a copy of his logbook; confirmed reviewing it for accuracy; testified that entries were made at or near the flight, probably within 30 minutes after passengers left; and the original GX 662 remained sealed. The Day 12 transcript (Document 763, pp.110–112) records that the narrower redacted version 662-RR was offered and admitted, replacing the earlier 662-R.
 
 - Trial transcript: https://maxwell.courtdaemon.com/trial/day/8/david-rodgers/ (Day 8, lines 735–870; unknown passenger handling at lines 1145–1164).
+- Day 12 court transcript, Document 763, pages 110–112: https://upload.wikimedia.org/wikipedia/commons/c/cc/USA_vs._Maxwell_jury_trial_transcript_-_volume_12.pdf#page=110
 - Evidence archive: https://maxwell.courtdaemon.com/evidence/trial/flight-logbook-of-epstein-pilot-david-rodgers/
 - DOJ announcement of public flight-log files, 27 February 2025: https://www.justice.gov/opa/pr/attorney-general-pamela-bondi-releases-first-phase-declassified-epstein-files
 - Third-party searchable flight-log transcription, printed page 41: https://epstein.paedemic.com/text/pdf/2022-10-30_Epstein-Flight-Logs-116p_ocr.pdf#page=41
