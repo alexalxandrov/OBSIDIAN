@@ -30,7 +30,7 @@ tags:
 
 ## Уровень 0 — Balmoral 1999 (отдельная историческая линия)
 
-Guardian 30 октября 2026 года сообщает, что Epstein и Maxwell находились в Balmoral в 1999 году как гости Andrew; фотографии, выпущенные DOJ, описаны как показывающие Epstein/Maxwell возле Balmoral и Andrew/Epstein на shooting trip. Police Scotland сообщила о ранней стадии inquiries по информации о пребывании Andrew, Epstein и Maxwell в Balmoral. Источник не связывает этот эпизод с Алисой и не устанавливает правонарушение.
+Guardian 30 октября 2026 года сообщает, что Epstein и Maxwell находились в Balmoral в 1999 году как гости Andrew; фотографии, выпущенные DOJ, описаны как показывающие Epstein/Maxwell возле Balmoral и Andrew/Epstein на shooting trip. 19 ноября Chief Constable Police Scotland Jo Farrell уточнила Sky News, что полиция изучает информацию, включающую allegations о trafficking of women at Balmoral involving Epstein and Andrew. Это подтверждает предмет проверки, не сам факт преступления. Источники не связывают этот эпизод с Алисой.
 
 ## Уровень 1 — дело Алисы, 2011–2012
 
