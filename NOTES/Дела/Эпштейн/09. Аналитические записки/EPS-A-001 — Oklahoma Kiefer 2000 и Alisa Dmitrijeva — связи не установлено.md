@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "EPS-A-001"
+  - "EPS-A-001 — Oklahoma Kiefer 2000 и Alisa Dmitrijeva: связи не установлено"
+  - "EPS-A-001 — Oklahoma / Kiefer 2000 и Alisa Dmitrijeva: разные линии"
 id: "EPS-A-001"
 дело: "EFTA / DOJ — архив исходных материалов"
 тип: "аналитическая записка / проверка возможной связи"
