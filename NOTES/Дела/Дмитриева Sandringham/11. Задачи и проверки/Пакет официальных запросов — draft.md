@@ -130,9 +130,12 @@ Yours faithfully,
 
 **Цель:** получить точный текст sentencing remarks/transcript, а не просить полицию пересказывать дело.
 
+Уже установлены суды по официальным отчётам GLA:
+- **2014:** Blackfriars Crown Court, London — девятинедельный процесс; Valujevs и Mezals осуждены за деятельность нелицензированных gangmasters.
+- **2016:** Huntingdon Crown Court — процесс по conspiracy to acquire criminal property и sham marriage/immigration offences; sentencing 20 May 2016.
+
 Запросить у HMCTS Court Records, чтобы они:
-- идентифицировали Crown Court, case number и дату sentencing по делам Juris Valujevs / Ivars Mezals (2014) и Juris Valujevs / Ivars Mezals / Oksana Valujeva / Lauma Vankova (2016);
-- сообщили, сохранились ли sentencing remarks и transcript;
+- подтвердили case number, точную дату sentencing и сохранились ли sentencing remarks/transcript;
 - указали порядок получения копии, стоимость и ограничения;
 - отдельно проверили, содержат ли публичные remarks упоминание Alisa Dmitrijeva / «like Alisa».
 
