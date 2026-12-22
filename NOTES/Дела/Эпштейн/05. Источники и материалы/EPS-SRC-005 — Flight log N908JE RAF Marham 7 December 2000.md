@@ -2,8 +2,8 @@
 id: "EPS-SRC-005"
 дело: "EFTA / DOJ — архив исходных материалов"
 тип: "источник"
-статус: "извлечение flight log сверено с судебной аутентификацией метода"
-уровень_источника: "A/B — court-authenticated logbook; accessible version is a third-party searchable transcription"
+статус: "судебный протокол подтверждает принятие журнала Rodgers; точная строка 7.12.2000 взята из сторонней транскрипции и ещё не сопоставлена с 662-RR"
+уровень_источника: "B/C — admitted redacted court logbook and separate third-party searchable transcription; page-level equivalence not yet confirmed"
 дата_события: "2000-12-05 — 2000-12-09"
 tags:
   - дело/эпштейн
@@ -31,7 +31,7 @@ The subsequent same-day Marham–Norwich flight (1430) is marked `Reposition`, w
 
 ## Limits
 
-This is not a full passenger manifest for every Epstein aircraft or every journey. It relates to the particular logbook and flights covered in that log. The accessible searchable table is a derivative transcription, not a direct image of the handwritten logbook. The unnamed passenger must remain unnamed. A recorded presence on an aircraft does not establish criminal conduct, trafficking, coercion, knowledge of other passengers' conduct or presence at Sandringham House.
+This is not a full passenger manifest for every Epstein aircraft or every journey. It relates to the particular logbook and flights covered in that log. The accessible searchable table is a derivative transcription, not a direct image of the handwritten logbook. The court record confirms admission of 662-RR, but the exact rows presented here have not yet been visually matched to that exhibit. The unnamed passenger must remain unnamed. A recorded presence on an aircraft does not establish criminal conduct, trafficking, coercion, knowledge of other passengers' conduct or presence at Sandringham House.
 
 The flight data concerns 2000 and is not evidence of a flight to Norfolk in 2011 or a link to Alisa Dmitrijeva.
 
