@@ -8,6 +8,7 @@ id: "EPS-P-002"
   - "[[EPS-SRC-007 — Guardian Police Scotland inquiry Balmoral October 2026]]"
   - "[[EPS-SRC-008 — Telegraph via Gulf News RAF Marham Sandringham 2000]]"
   - "[[EPS-SRC-009 — Sky News Police Scotland Balmoral inquiry 19 November 2026]]"
+  - "[[EPS-SRC-013 — EFTA00020517–19: DOJ PDF и сторонняя OCR-транскрипция FBI intake record]]"
 tags:
   - дело/эпштейн
   - тип/лицо
@@ -27,6 +28,10 @@ Guardian сообщает, что Maxwell и Epstein находились в Bal
 ## Balmoral inquiry, update 19 November 2026
 
 The Sky News report describes Police Scotland as examining information about allegations of trafficking on the Balmoral estate involving Epstein and Andrew. The public statement confirms the scope of information being examined, not the truth of the allegations or a finding about Maxwell. No link to Alisa Dmitrijeva is established.
+
+## Упоминание в анонимном FBI intake report EFTA00020517–19
+
+Сторонняя OCR-транскрипция intake report передаёт, что анонимный заявитель многократно упоминал имя “Ghislaine”, предполагал, что Ghislaine могла помогать деньгами женщине, и позднее высказал собственную версию о связи предполагаемого убийства женщины с Ghislaine. Это выводы и allegations самого анонимного заявителя, а не проверенные факты или вывод FBI. В том же отчёте передаётся рассказ заявителя о том, что женщина якобы описывала сексуальное насилие со стороны Epstein и Donald J. Trump; эта фраза также не является доказательством. DOJ публично назвало claims “unfounded and false”, а Oklahoma отказывается утверждать истинность account. См. [[EPS-SRC-013]] и [[EPS-F-003]].
 
 ## Ограничения
 
