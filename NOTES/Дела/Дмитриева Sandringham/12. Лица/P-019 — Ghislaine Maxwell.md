@@ -9,6 +9,8 @@ id: "DMI-PERSON-P-019"
   - "[[S24 — BBC — Эндрю и Эпштейн]]"
   - "[[S34 — ICO — Decision notice IC-87583-R5M3 — хронология Andrew, Epstein, Maxwell]]"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
+  - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
+  - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -23,6 +25,8 @@ tags:
 Ghislaine Maxwell — лицо, названное в источниках как тогдашняя партнёрша Jeffrey Epstein и знакомая Andrew. Эта запись ограничена событием Sandringham 2000 года и тем, что непосредственно описано в материалах дела.
 
 ## Роль в контексте дела
+
+Отдельная публикация сообщает, что Maxwell и Epstein находились в Balmoral в 1999 году как гости Andrew; в 2026 году Guardian описала раннюю стадию Police Scotland inquiries, связанные с информацией об их пребывании там. Это отдельная линия, не доказательство связи с Алисой Дмитриевой.
 
 Центральная персона мероприятия в Sandringham в декабре 2000 года, которое ICO описывает как surprise birthday party, устроенную Andrew для Maxwell. В интервью Andrew возражал против формулировки «birthday party» и называл событие «shooting weekend».
 
