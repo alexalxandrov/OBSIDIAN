@@ -5,6 +5,7 @@ id: "DMI-W-025"
 приоритет: "высокий"
 статус: "🔴 публичный статус подтверждён 01.12.2026; прямой запрос не отправлен"
 источники:
+  - "[[S53 — Official legal framework and contacts for coroner and disclosure]]"
   - "[[S43 — SWNS EADT — статус расследования 1 December 2026]]"
 tags:
   - дело/дмитриева
