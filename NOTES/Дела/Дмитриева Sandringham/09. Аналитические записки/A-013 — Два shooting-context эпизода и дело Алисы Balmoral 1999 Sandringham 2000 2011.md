@@ -49,7 +49,7 @@ tags:
 - Следующий сегмент Marham → Norwich помечен Reposition; именованный список пассажиров отсутствует.
 - 9.12.2000 отдельный сегмент Norwich → Gander перечисляет Epstein, Maxwell, Emmy Tayler и Kelly Spamm.
 
-**Ограничения:** полёт в RAF Marham не равен посадке на Sandringham; список рейса не является полным guest list дома; Female (1) не идентифицирована.
+**Ограничения:** пассажирская строка на странице 41 происходит из сторонней поисковой транскрипции, пока не сопоставленной визуально с 662-RR; полёт в RAF Marham не равен посадке на Sandringham; список рейса не является полным guest list дома; Female (1) не идентифицирована.
 
 ## Контур C — деятельность Sandringham Estate в 2011 году
 
@@ -69,7 +69,7 @@ tags:
 |---|---|---|
 | Andrew ↔ Epstein / Maxwell, Balmoral 1999 | журналистский рассказ о пребывании; DOJ-released photos | Контекст пребывания сообщается; детали police inquiry early-stage |
 | Andrew ↔ Epstein / Maxwell, Sandringham 2000 | интервью Andrew, ICO, BBC/Telegraph | Поддержано публичными источниками |
-| N908JE ↔ RAF Marham, 7.12.2000 | flight logbook exhibit / транскрипция + судебные показания пилота | Поддержано; оригинальный рукописный лист требует визуальной сверки |
+| N908JE ↔ RAF Marham, 7.12.2000 | сторонняя searchable transcription; отдельно — court transcript, подтверждающий принятие 662-RR | В транскрипции указан маршрут и passenger row; конкретная страница пока не сопоставлена визуально с 662-RR |
 | Epstein / Maxwell ↔ Sandringham 2000 after Marham | Telegraph reprint in Gulf News | Сообщено журналистами; не flight-log manifest of arrival at the house |
 | Estate staff ↔ Norfolk Police, 2011 | contemporaneous Guardian report quoting DCI | Полиция разговаривала с названными категориями персонала; содержание неизвестно |
 | Участники событий 1999/2000 ↔ Alisa case 2011 | прямого первичного документа нет | Не подтверждено |
