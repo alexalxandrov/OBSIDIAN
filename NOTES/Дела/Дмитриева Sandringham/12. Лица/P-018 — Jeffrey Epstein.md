@@ -9,6 +9,8 @@ id: "DMI-PERSON-P-018"
   - "[[S24 — BBC — Эндрю и Эпштейн]]"
   - "[[S34 — ICO — Decision notice IC-87583-R5M3 — хронология Andrew, Epstein, Maxwell]]"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
+  - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
+  - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -23,6 +25,8 @@ tags:
 Jeffrey Epstein — американский финансист, фигурирующий в материалах как знакомый Andrew и партнёр Ghislaine Maxwell. Эта карточка не пытается реконструировать весь круг его контактов; она фиксирует только связи, относящиеся к Sandringham и проверяемые по материалам данного дела.
 
 ## Роль в контексте дела
+
+Помимо Sandringham 2000, отдельные материалы сообщают о пребывании Epstein в Balmoral в 1999 году вместе с Maxwell, как гостей Andrew. Guardian в октябре 2026 года сообщила о ранней стадии Police Scotland inquiries по информации о том пребывании. Не объединять этот шотландский эпизод с расследованием смерти Алисы в Norfolk.
 
 Гость мероприятия в Sandringham в декабре 2000 года; Andrew в интервью BBC подтвердил, что пригласил его. Это событие предшествует исчезновению Алисы примерно на 11 лет.
 
