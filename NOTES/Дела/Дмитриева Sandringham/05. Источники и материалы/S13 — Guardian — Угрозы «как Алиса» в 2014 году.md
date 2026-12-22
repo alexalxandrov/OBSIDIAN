@@ -2,22 +2,34 @@
 id: "DMI-SRC-S13"
 дело: "Дмитриева Sandringham"
 тип: "источник"
-статус: "указан в библиографии исходного досье"
+статус: "проверен; сопоставлен с официальным отчётом GLA"
 уровень_источника: "B — сильный вторичный"
 tags:
   - дело/дмитриева
   - тип/источник
+  - линия/угрозы-2014
 ---
 
 # S13 — Guardian — Угрозы «как Алиса» в 2014 году
 
-**Библиографическая запись:** S13 The Guardian / Felicity Lawrence, “Latvians guilty of illegal gangmaster role in case exposing debt-bondage”, 18.12.2014. — Blackfriars Crown Court, Valujevs / Mezals, двух свидетелей угрожали «like Alise», эксплуатация и долги.
+**Источник:** The Guardian / Felicity Lawrence, “Latvians guilty of illegal gangmaster role in case exposing debt-bondage”, 18.12.2014.
+**URL:** https://www.theguardian.com/world/2014/dec/18/latvians-guilty-illegal-gangmaster-east-anglia-valujevs-mezals
 
-**Ссылка:** [Открыть источник](https://www.theguardian.com/world/2014/dec/18/latvians-guilty-illegal-gangmaster-east-anglia-valujevs-mezals)
+## Что сообщает публикация
 
-**Оценка:** B — сильный вторичный.
+Guardian пишет, что два свидетеля рассказали суду об угрозах, что они могут оказаться «like Alise», если будут жаловаться. В той же статье описаны обвинения в эксплуатации и долговом контроле со стороны Juris Valujevs и Ivars Mezals.
 
-**Ограничение:** Карточка фиксирует библиографию исходного досье; доступность и содержание оригинала следует проверять при использовании.
+## Сопоставление с официальным источником
+
+Квартальный отчёт Gangmasters Licensing Authority за октябрь–декабрь 2014 года конкретно сообщает, что **Juris Valujevs** сказал одной свидетельнице, что она «end up like Alisa». Отдельно GLA пишет о другой свидетельнице, которой Ivars Mezals предложил погасить долг продажей органов. См. [[S45 — Gangmasters Licensing Authority — CEO Quarterly Report October-December 2014]].
+
+PA/Guardian 19.12.2014 использует более обобщённую формулировку: жаловавшимся якобы говорили «your life will be ended like Alisa’s». Поэтому газетные формулировки нельзя свести к двум одинаковым репликам без стенограммы.
+
+## Вывод
+
+Официальный отчёт GLA подтверждает по меньшей мере один эпизод угрозы с упоминанием Алисы и атрибутирует его Валуйевсу. Полная атрибуция всех эпизодов, адресаты и контекст остаются неустановленными до получения судебных материалов.
+
+**Связано:** [[S45 — Gangmasters Licensing Authority — CEO Quarterly Report October-December 2014]] · [[W-012 — Получить судебные материалы угроз 2014 года]] · [[Q-001 — Кем именно и в какой форме была произнесена фраза «like Alise» в каждом из]].
 
 ---
-**Навигация:** [[00. Главная заметка]] · [[Навигация — Источники и материалы]].
+**Навигация:** [[Навигация — Источники и материалы]].
