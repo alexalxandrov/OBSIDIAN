@@ -8,6 +8,8 @@ id: "DMI-PERSON-P-017"
   - "[[S21 — Транскрипт Newsnight — копия PDF]]"
   - "[[S34 — ICO — Decision notice IC-87583-R5M3 — хронология Andrew, Epstein, Maxwell]]"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
+  - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
+  - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
@@ -31,6 +33,10 @@ tags:
 - На вопрос Emily Maitlis о birthday party для Maxwell в Sandringham Andrew ответил: «No, it was a shooting weekend», затем назвал его «a straightforward shooting weekend».
 - Официальное решение ICO IC-87583-R5M3 от 11 марта 2021 года в обзорной части описывает декабрьское событие как surprise birthday party для Maxwell, устроенную Andrew, с Epstein среди гостей.
 - Само решение ICO касалось запроса о наличии переписки FCDO за январь—июнь 2002 года; ICO разрешил ведомству не подтверждать и не опровергать наличие информации. Решение не раскрывает запрошенную переписку.
+
+## Balmoral 1999 — отдельный контекст
+
+Guardian 30 октября 2026 года сообщила о пребывании Epstein и Maxwell в Balmoral в 1999 году как гостей Andrew и о ранней стадии Police Scotland inquiries по информации об этом эпизоде. Это отдельный объект и отдельная полицейская линия. В материалах нет связи этого эпизода с Алисой Дмитриевой.
 
 ## Дополнительная проверка flight log 7 декабря 2000 года
 
