@@ -11,6 +11,7 @@ id: "DMI-PERSON-P-018"
   - "[[S35 — BBC — Andrew’s links to Jeffrey Epstein — Sandringham 2000]]"
   - "[[S38 — Telegraph через Gulf News — рейс RAF Marham и визит Sandringham 2000]]"
   - "[[S39 — Guardian — Police Scotland inquiry into Balmoral stay 1999]]"
+  - "[[S40 — Sky News — Police Scotland examines Balmoral trafficking allegations 19 November 2026]]"
 tags:
   - дело/дмитриева
   - дело/эпштейн
