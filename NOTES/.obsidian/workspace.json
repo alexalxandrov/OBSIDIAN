@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9a4f64650f462f90",
+        "id": "90c80a2feea6ffd2",
         "type": "tabs",
         "children": [
           {
-            "id": "d855aeaf7ed0f5ba",
+            "id": "3e944673017787ea",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00. Навигация.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "00. Навигация"
             }
           }
         ]
@@ -181,7 +185,7 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "4c07468ee18ed2b5",
+  "active": "3e944673017787ea",
   "lastOpenFiles": [
     "12. Лица — единый реестр персональных досье.md",
     "Дела/Действия/00. Реестр действий.md",
